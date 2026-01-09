@@ -1,0 +1,7 @@
+body{font-family: system-ui, Arial; padding:12px; direction:rtl; background:#f7f7f7}
+.page{max-width:480px;margin:0 auto}
+input{display:block;padding:8px;margin:8px 0;width:100%}
+button{padding:8px 12px;margin-top:8px;border-radius:8px;background:#0ea5a4;border:none;color:white}
+.card{background:white;padding:12px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,0.06);margin-top:12px}
+.big{font-size:28px;font-weight:700}
+.muted{color:#666;font-size:14px}
